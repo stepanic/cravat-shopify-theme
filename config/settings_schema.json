@@ -1,11 +1,11 @@
 [
   {
     "name": "theme_info",
-    "theme_name": "Dawn",
-    "theme_version": "15.4.0",
-    "theme_author": "Shopify",
-    "theme_documentation_url": "https://help.shopify.com/manual/online-store/themes",
-    "theme_support_url": "https://support.shopify.com/"
+    "theme_name": "Cravat",
+    "theme_version": "1.0.0",
+    "theme_author": "Stepanic",
+    "theme_documentation_url": "https://github.com/stepanic/cravat-shopify-theme",
+    "theme_support_url": "https://github.com/stepanic/cravat-shopify-theme/issues"
   },
   {
     "name": "t:settings_schema.logo.name",
